@@ -1,8 +1,8 @@
 {
     "product":  "lor-router",
     "type":  "app",
-    "version":  "2026.07.25.7",
-    "build":  2026072507,
+    "version":  "2026.07.25.8",
+    "build":  2026072508,
     "channel":  "stable",
     "target":  "ipq50xx/arm",
     "arch":  "arm_cortex-a7_neon-vfpv4",
@@ -12,19 +12,19 @@
                    "CR8809 M79",
                    "main M79"
                ],
-    "url":  "https://github.com/Solsticen/lor-router-cr8809-ota/releases/download/v2026.07.25.7-cr8809-m79/lor-router-cr8809-m79-armv7",
+    "url":  "https://github.com/Solsticen/lor-router-cr8809-ota/releases/download/v2026.07.25.8-cr8809-m79/lor-router-cr8809-m79-armv7",
     "file":  "lor-router-cr8809-m79-armv7",
     "install_path":  "/etc/fastodin.com/solora",
     "service":  "/etc/init.d/solora.service",
     "runner":  "/bin/solora-runner",
-    "sha256":  "97d87de6619fc8d2c5653b1ce8a3c5f54cb9470764d0a3271a283cd0c847a7e9",
+    "sha256":  "852b2848fb6b678bddb6344765b14081686d6c1adf3f26c01c4fa774ca4a326c",
     "size":  8257698,
     "min_build":  2026072502,
     "release_notes":  [
                           "Tach OTA rieng cho CR8809 M79 / Redmi AX3000",
-                          "Them Cache-Control no-cache khi tai manifest/signature OTA",
+                          "Them cache-buster query khi tai manifest va signature",
                           "Installer OTA dung /tmp staging de phu hop overlay nho",
-                          "Tranh loi text file busy va no space left on device khi cap nhat app-only"
+                          "Tranh cache GitHub raw, text file busy va no space left on device"
                       ],
-    "published_at":  "2026-07-25T13:47:09Z"
+    "published_at":  "2026-07-25T13:49:05Z"
 }
