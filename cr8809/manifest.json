@@ -1,8 +1,8 @@
 {
     "product":  "lor-router",
     "type":  "app",
-    "version":  "2026.07.25.5",
-    "build":  2026072505,
+    "version":  "2026.07.25.6",
+    "build":  2026072506,
     "channel":  "stable",
     "target":  "ipq50xx/arm",
     "arch":  "arm_cortex-a7_neon-vfpv4",
@@ -12,19 +12,19 @@
                    "CR8809 M79",
                    "main M79"
                ],
-    "url":  "https://github.com/Solsticen/lor-router-cr8809-ota/releases/download/v2026.07.25.5-cr8809-m79/lor-router-cr8809-m79-armv7",
+    "url":  "https://github.com/Solsticen/lor-router-cr8809-ota/releases/download/v2026.07.25.6-cr8809-m79/lor-router-cr8809-m79-armv7",
     "file":  "lor-router-cr8809-m79-armv7",
     "install_path":  "/etc/fastodin.com/solora",
     "service":  "/etc/init.d/solora.service",
     "runner":  "/bin/solora-runner",
-    "sha256":  "9f20a74e97902d25b2c844c5a30d53fbe1b0c24961fe509a33b64792e941caad",
+    "sha256":  "be8483b1ba70adbe30863c73d02b024da0a34cd96e5a540408d0ee5ee40861f5",
     "size":  8257698,
     "min_build":  2026072502,
     "release_notes":  [
                           "Tach OTA rieng cho CR8809 M79 / Redmi AX3000",
-                          "Hardcode manifest path moi main/cr8809/manifest.json",
-                          "Sua co che cai app-only bang rename de tranh text file busy",
-                          "Release test that cho nut Check update va Download and install"
+                          "Hardcode manifest path main/cr8809/manifest.json",
+                          "Sua installer OTA dung /tmp staging de phu hop overlay nho",
+                          "Tranh loi text file busy va no space left on device khi cap nhat app-only"
                       ],
-    "published_at":  "2026-07-25T13:39:43Z"
+    "published_at":  "2026-07-25T13:44:03Z"
 }
