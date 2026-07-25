@@ -1,8 +1,8 @@
 {
     "product":  "lor-router",
     "type":  "app",
-    "version":  "2026.07.25.6",
-    "build":  2026072506,
+    "version":  "2026.07.25.7",
+    "build":  2026072507,
     "channel":  "stable",
     "target":  "ipq50xx/arm",
     "arch":  "arm_cortex-a7_neon-vfpv4",
@@ -12,19 +12,19 @@
                    "CR8809 M79",
                    "main M79"
                ],
-    "url":  "https://github.com/Solsticen/lor-router-cr8809-ota/releases/download/v2026.07.25.6-cr8809-m79/lor-router-cr8809-m79-armv7",
+    "url":  "https://github.com/Solsticen/lor-router-cr8809-ota/releases/download/v2026.07.25.7-cr8809-m79/lor-router-cr8809-m79-armv7",
     "file":  "lor-router-cr8809-m79-armv7",
     "install_path":  "/etc/fastodin.com/solora",
     "service":  "/etc/init.d/solora.service",
     "runner":  "/bin/solora-runner",
-    "sha256":  "be8483b1ba70adbe30863c73d02b024da0a34cd96e5a540408d0ee5ee40861f5",
+    "sha256":  "97d87de6619fc8d2c5653b1ce8a3c5f54cb9470764d0a3271a283cd0c847a7e9",
     "size":  8257698,
     "min_build":  2026072502,
     "release_notes":  [
                           "Tach OTA rieng cho CR8809 M79 / Redmi AX3000",
-                          "Hardcode manifest path main/cr8809/manifest.json",
-                          "Sua installer OTA dung /tmp staging de phu hop overlay nho",
+                          "Them Cache-Control no-cache khi tai manifest/signature OTA",
+                          "Installer OTA dung /tmp staging de phu hop overlay nho",
                           "Tranh loi text file busy va no space left on device khi cap nhat app-only"
                       ],
-    "published_at":  "2026-07-25T13:44:03Z"
+    "published_at":  "2026-07-25T13:47:09Z"
 }
