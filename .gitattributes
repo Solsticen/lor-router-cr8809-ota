@@ -1,4 +1,6 @@
 manifest.json binary
 manifest.json.sig binary
+cr8809/manifest.json binary
+cr8809/manifest.json.sig binary
 SHA256SUMS.txt text eol=lf
 README.md text eol=lf
