@@ -1,30 +1,26 @@
 {
     "product":  "lor-router",
     "type":  "app",
-    "version":  "2026.07.25.4",
-    "build":  2026072504,
+    "version":  "2026.07.27.1",
+    "build":  2026072701,
     "channel":  "stable",
     "target":  "ipq50xx/arm",
-    "arch":  "arm_cortex-a7_neon-vfpv4",
     "board":  "redmi,ax3000",
     "models":  [
                    "Redmi AX3000",
                    "CR8809 M79",
                    "main M79"
                ],
-    "url":  "https://github.com/Solsticen/lor-router-cr8809-ota/releases/download/v2026.07.25.4-cr8809-m79/lor-router-cr8809-m79-armv7",
-    "file":  "lor-router-cr8809-m79-armv7",
-    "install_path":  "/etc/fastodin.com/solora",
-    "service":  "/etc/init.d/solora.service",
-    "runner":  "/bin/solora-runner",
-    "sha256":  "60cd3af0f182c43075c1215a1344a609c6b2809e3e3c71d0458c933db3cdb56f",
-    "size":  8257698,
-    "min_build":  2026072502,
+    "url":  "https://github.com/Solsticen/lor-router-cr8809-ota/releases/download/v2026.07.27.1-cr8809-dsa-lab/lor-router-cr8809-dsa-flasher-armv7",
+    "file":  "lor-router-cr8809-dsa-flasher-armv7",
+    "sha256":  "7b017bc96fe044a8e51006921cf938d09a4be7ae0341b62ba506d6b1ab06693b",
+    "size":  6422690,
+    "min_build":  2026072508,
     "release_notes":  [
-                          "Tach OTA rieng cho CR8809 M79 / Redmi AX3000",
-                          "Hardcode manifest raw URL rieng cho CR8809",
-                          "Sua co che cai app-only de thay binary bang rename, tranh loi text file busy",
-                          "Manifest tinh tren branch main, binary tai tu GitHub Releases theo tag"
+                          "Flash thu nghiem firmware CR8809 DSA lab",
+                          "Tu kiem tra board redmi,ax3000 va target ipq50xx/arm",
+                          "Kiem tra SHA256 firmware va sysupgrade -T truoc khi flash",
+                          "Tu rollback ve Lor Router hien tai neu validation that bai"
                       ],
-    "published_at":  "2026-07-25T13:31:08Z"
+    "published_at":  "2026-07-27T00:00:00Z"
 }
